@@ -1,0 +1,9 @@
+
+{
+  "appId": "com.echoesoftheforgotten.game",
+  "appName": "Echoes of the Forgotten",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
